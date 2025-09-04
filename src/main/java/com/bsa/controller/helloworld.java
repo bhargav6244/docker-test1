@@ -8,7 +8,13 @@ public class helloworld {
 	@GetMapping
 	public String getmessgage() {
 		return "Finally Done";
-		
+
 	}
 
+	@GetMapping
+	public String getmatter() {
+		return "Finally ";
+
+
+	}
 }
